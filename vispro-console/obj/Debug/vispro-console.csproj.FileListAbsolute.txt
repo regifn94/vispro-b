@@ -1,0 +1,8 @@
+D:\UNKLAB\2025-2026 Sem 1\vispro\B\vispro-console\vispro-console\bin\Debug\vispro-console.exe.config
+D:\UNKLAB\2025-2026 Sem 1\vispro\B\vispro-console\vispro-console\bin\Debug\vispro-console.exe
+D:\UNKLAB\2025-2026 Sem 1\vispro\B\vispro-console\vispro-console\bin\Debug\vispro-console.pdb
+D:\UNKLAB\2025-2026 Sem 1\vispro\B\vispro-console\vispro-console\obj\Debug\vispro-console.csproj.AssemblyReference.cache
+D:\UNKLAB\2025-2026 Sem 1\vispro\B\vispro-console\vispro-console\obj\Debug\vispro-console.csproj.CoreCompileInputs.cache
+D:\UNKLAB\2025-2026 Sem 1\vispro\B\vispro-console\vispro-console\obj\Debug\vispro-console.exe
+D:\UNKLAB\2025-2026 Sem 1\vispro\B\vispro-console\vispro-console\obj\Debug\vispro-console.pdb
+D:\UNKLAB\2025-2026 Sem 1\vispro\B\vispro-console\vispro-console\obj\Debug\vispro-console.exe.config
