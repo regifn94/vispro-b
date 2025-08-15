@@ -15,14 +15,31 @@ namespace vispro_console
             //Console.WriteLine("Hello " + name);
             //Console.WriteLine("hasil penjumlahan = " + sum);
 
-            int number = 2;
-            if(number % 2 == 0)
+            int number = Convert.ToInt32(Console.ReadLine());
+            //if (number % 2 == 0)
+            //{
+            //    Console.WriteLine("Bilangan Genap");
+            //}
+            //else
+            //{
+            //    Console.WriteLine("Bilangan Ganjil");
+            //}
+
+            //for (int i =0; i< number; i++)
+            //{
+            //    for(int j = 0; j< i; j++)
+            //    {
+            //        Console.Write("*");
+            //    }
+            //    Console.WriteLine();
+            //}
+            int i = 0;
+            Console.WriteLine("number = " + number);
+            Console.WriteLine("i = "+ i);
+            while (i<number)
             {
-                Console.WriteLine("Bilangan Genap");
-            }
-            else
-            {
-                Console.WriteLine("Bilangan Ganjil");
+                Console.WriteLine("*");
+                i++;
             }
         }
     }
